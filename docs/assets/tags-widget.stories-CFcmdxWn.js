@@ -1,0 +1,46 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{b as t,n,t as r}from"./build-module-BXs6jvWf.js";import{t as i}from"./jsx-runtime-CFwixLRt.js";import{j as a,t as o}from"./build-module-Dxhc9xxH.js";import{Kn as s}from"./build-module-B2OSzUga.js";import{Gn as c,Sn as l,t as u,xt as d}from"./src-5RiygVm-.js";import{t as f}from"./src-D8wXorrc.js";import{B as p,K as ee,g as te,o as ne}from"./charts-provider-BUiv2vCc.js";import{a as m,r as h}from"./src-BTbgKFFW.js";import{t as re}from"./widget-state-CV6_dHrn.js";import{X as ie,g as ae,h as g,i as _,n as v,r as y,v as oe,y as se}from"./with-story-router-DALZoEll.js";import"./constants-GDx8OkWo.js";import{r as ce,t as b}from"./leaderboard-skeleton-B1gN3ucW.js";import{n as x,r as le,s as S}from"./register-report-mocks-C8vGiTw_.js";import{l as C,o as ue,s as de}from"./locations-geo-chart-ByH2Drw5.js";import{a as fe,c as pe,i as w,l as me,o as he,r as ge,s as _e,u as ve}from"./with-widget-canvas-DY3JBqka.js";import{n as ye,t as be}from"./use-no-published-posts-z7PMG46k.js";var T,E,D,O,xe=e((()=>{T=`_root_15if1_1`,E=`_content_15if1_9`,D=`_childList_15if1_19`,O={root:T,content:E,childList:D}}));function k({reportParams:e,max:t,termType:n}){let{data:r,isLoading:i,isFetching:o,isError:s,refetch:c}=d({...e,max:n?g:t}),u=(0,a.useMemo)(()=>{let e=r?.data?.[0]?.items??[];return(n?l(e,n):e).slice(0,t>0?t:void 0).map(e=>{let t=e.link??e.labelText,n=(e.children??[]).map(e=>({id:e.link??`${t}-${e.label}`,label:e.label,labelIcon:e.labelIcon,link:e.link}));return{id:t,label:e.labelText,labelIcon:e.label[0]?.labelIcon??``,value:e.value,link:e.link,children:n}})},[r,t,n]);return{data:u,isLoading:i,isFetching:o,isError:u.length===0&&s,refetch:c}}var A=e((()=>{o(),u(),_()}));function j({members:e}){return(0,N.jsx)(s,{direction:`column`,className:O.childList,children:e.map(e=>(0,N.jsx)(ue,{label:e.label,media:{kind:`icon`,icon:h(e.labelIcon)},action:C({href:m(e.link)??void 0,hasChildren:!1})},e.id))})}function Se(e){return e===`tag`?{column:n(`Tags`,`jetpack-premium-analytics-pkg`),backLink:n(`All tags`,`jetpack-premium-analytics-pkg`),drillDown:e=>t(n(`View the tags in %s`,`jetpack-premium-analytics-pkg`),e)}:e===`category`?{column:n(`Categories`,`jetpack-premium-analytics-pkg`),backLink:n(`All categories`,`jetpack-premium-analytics-pkg`),drillDown:e=>t(n(`View the categories in %s`,`jetpack-premium-analytics-pkg`),e)}:{column:n(`Tags & categories`,`jetpack-premium-analytics-pkg`),backLink:n(`All tags & categories`,`jetpack-premium-analytics-pkg`),drillDown:e=>t(n(`View the tags and categories in %s`,`jetpack-premium-analytics-pkg`),e)}}function Ce({termType:e}){let{reportParams:t}=ee(),{data:r,isLoading:i,isFetching:o,isError:c,refetch:l}=k({reportParams:t,max:10,termType:e}),u=(0,a.useMemo)(()=>Se(e),[e]),{drillDownItem:d,drillDown:f,resetDrillDown:p}=ne(),{noPublishedPosts:g,isChecking:_}=ye(!i&&!c&&r.length===0),v=(0,a.useMemo)(()=>d?r.find(e=>e.label===d)??null:null,[r,d]);(0,a.useEffect)(()=>{d&&!v&&p()},[d,v,p]);let y=(0,a.useMemo)(()=>r.map(e=>{let t=e.children.length>0;return{id:e.id,currentValue:e.value,...de({label:e.label,media:{kind:`icon`,icon:h(e.labelIcon)},action:C({href:m(e.link)??void 0,hasChildren:t,drillDown:{onClick:()=>f(e.label),ariaLabel:u.drillDown(e.label)}})})}}),[r,f,u]);return te({report:`tags`,section:ae(e),csv:{exporter:e?se[e]:oe,status:{isLoading:i,isError:c},rowCount:r.length}}),(0,N.jsx)(s,{className:O.root,children:(0,N.jsxs)(`div`,{className:O.content,children:[v&&(0,N.jsx)(ie,{label:u.backLink,onClick:p}),(0,N.jsx)(re,{isLoading:i||_,isFetching:o,isError:c,isEmpty:r.length===0,error:{description:n(`We couldn't load tags & categories. Please try again in a moment.`,`jetpack-premium-analytics-pkg`),actions:[{label:n(`Retry`,`jetpack-premium-analytics-pkg`),onClick:l}]},empty:g?{description:n(`You don’t have tags or categories recorded yet.`,`jetpack-premium-analytics-pkg`)}:void 0,renderLoading:v?void 0:(0,N.jsx)(b,{rows:10}),children:v?(0,N.jsx)(j,{members:v.children}):(0,N.jsx)(ce,{data:y,withOverlayLabel:!0,showLegend:!1,dataFormat:{type:`number`,options:{useMultipliers:!1,decimals:0}},columns:{label:u.column,metric:`views`}})})]})})}function M({attributes:e={}}){let t=e.termType===`tag`||e.termType===`category`?e.termType:void 0;return(0,N.jsx)(p,{attributes:e,children:(0,N.jsx)(Ce,{termType:t},t??`all`)})}var N,we=e((()=>{_(),o(),r(),f(),be(),xe(),A(),N=i()})),P,F,I,L,R,z,B,V,H,Te=e((()=>{P=`jpa/tags`,F=`jpa/category`,I=`Top tags & categories`,L=`The tags and categories of your most viewed posts in the selected period, ranked by views.`,R={content:`The tags and categories of your most viewed posts in the selected period, ranked by views. A post counts toward each of its current tags and categories, so this is a breakdown of popular posts by topic rather than a filter over all traffic.`,links:[{label:`Learn more`,href:`https://jetpack.com/support/jetpack-stats/`}]},z=`stats`,B=`framed`,V=[{id:`termType`,type:`jpa/toggle-group`,label:`View`,relevance:`high`,elements:[{value:`all`,label:`All`},{value:`tag`,label:`Tags`},{value:`category`,label:`Categories`}]}],H={name:P,icon:F,title:I,description:L,help:R,category:z,presentation:B,attributes:V}}));function U({termType:e}={}){return(0,W.jsx)(M,{attributes:{termType:e,reportParams:c()}})}function Ee(e){return(0,W.jsx)(M,{...e})}function De({termType:e,...t}){return(0,W.jsx)(pe,{...t,widgetType:K,renderModule:G,renderComponent:Ee,attributes:{termType:e,reportParams:c(!0)}})}var W,G,K,q,J,Y,X,Z,Q,$;e((()=>{u(),me(),v(),he(),ge(),x(),we(),Te(),W=i(),le(),G=`storybook/tags`,K=fe(H),q={title:`Packages/Premium Analytics/Widgets/Tags`,component:M,tags:[`autodocs`],argTypes:{termType:{control:`inline-radio`,options:[`all`,`tag`,`category`],description:`Show tags, categories, or both. Rendered as an inline control in the widget frame header by the host.`}},parameters:{docs:{description:{component:`The "Tags & categories" widget. Displays the tags and categories of the site's most viewed posts over the dashboard's period, ranked by views; the endpoint reports no comparison. Single tags/categories link to their archive; grouped rows (several tags/categories sharing posts) drill down to their members. Ported from the Jetpack Stats Tags & categories module.`}}}},J={render:U,args:{termType:`all`},decorators:[w,y]},Y={render:U,tags:[`!autodocs`],decorators:[w,y],beforeEach:()=>(S(`stats/tags`,`loading`),()=>S(`stats/tags`,null))},X={render:U,tags:[`!autodocs`],decorators:[w,y],beforeEach:()=>(S(`stats/tags`,`error`),()=>S(`stats/tags`,null))},Z={render:U,tags:[`!autodocs`],decorators:[w,y],beforeEach:()=>(S(`stats/tags`,`empty`),()=>S(`stats/tags`,null))},Q={tags:[`widget-dashboard`],render:e=>(0,W.jsx)(De,{...e}),args:{..._e,termType:`all`},argTypes:{...ve},decorators:[y]},$=[`Default`,`Loading`,`Error`,`Empty`,`WidgetDashboardWithWidget`],J.parameters={...J.parameters,docs:{...J.parameters?.docs,source:{originalSource:`{
+  render: renderTags,
+  args: {
+    termType: 'all'
+  },
+  decorators: [withWidgetCanvas, withStoryRouter]
+}`,...J.parameters?.docs?.source}}},Y.parameters={...Y.parameters,docs:{...Y.parameters?.docs,source:{originalSource:`{
+  render: renderTags,
+  // Kept off the shared autodocs page: the mock override is keyed by path, so it
+  // would otherwise force the sibling stories on that page into the same state.
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    setReportMockState('stats/tags', 'loading');
+    return () => setReportMockState('stats/tags', null);
+  }
+}`,...Y.parameters?.docs?.source},description:{story:`First load: the fetch is in flight, so the widget shows its loading state. The
+mock is forced to never resolve for the duration of this story.`,...Y.parameters?.docs?.description}}},X.parameters={...X.parameters,docs:{...X.parameters?.docs,source:{originalSource:`{
+  render: renderTags,
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    setReportMockState('stats/tags', 'error');
+    return () => setReportMockState('stats/tags', null);
+  }
+}`,...X.parameters?.docs?.source},description:{story:`The fetch failed: the widget shows its error state with a Retry action (which
+re-runs the query — still mocked as failing while this story is active).`,...X.parameters?.docs?.description}}},Z.parameters={...Z.parameters,docs:{...Z.parameters?.docs,source:{originalSource:`{
+  render: renderTags,
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    setReportMockState('stats/tags', 'empty');
+    return () => setReportMockState('stats/tags', null);
+  }
+}`,...Z.parameters?.docs?.source},description:{story:`Resolved with no rows: the widget shows its empty state.`,...Z.parameters?.docs?.description}}},Q.parameters={...Q.parameters,docs:{...Q.parameters?.docs,source:{originalSource:`{
+  tags: ['widget-dashboard'],
+  render: args => <TagsDashboardStory {...args} />,
+  args: {
+    ...DEFAULT_WIDGET_DASHBOARD_STORY_ARGS,
+    termType: 'all'
+  },
+  argTypes: {
+    ...widgetDashboardWithWidgetArgTypes
+  },
+  decorators: [withStoryRouter]
+}`,...Q.parameters?.docs?.source}}}}))();export{J as Default,Z as Empty,X as Error,Y as Loading,Q as WidgetDashboardWithWidget,$ as __namedExportsOrder,q as default};
