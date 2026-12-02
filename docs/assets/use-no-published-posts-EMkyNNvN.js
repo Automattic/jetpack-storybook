@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{_n as t,t as n,z as r}from"./src-BpypvCut.js";function i(e){let n=t(r(),{enabled:e});return{noPublishedPosts:e&&!n.isError&&n.data===null,isChecking:e&&n.isLoading}}var a=e((()=>{n()}));export{i as n,a as t};
