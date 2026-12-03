@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{hr as t,t as n,yr as r}from"./src-CL-NofoQ.js";import{G as i,t as a}from"./src-CFLkDNMV.js";function o(e,n,a,o){let s=n.from?i(n.from,a):``,c=n.to?i(n.to,a):``;return{options:t(e,s,c),interval:r(e,s,c,o)}}var s=e((()=>{n(),a()}));export{s as n,o as t};
