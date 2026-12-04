@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{R as t,t as n,vn as r}from"./src-C1-HUNkt.js";function i(e){let n=r(t(),{enabled:e});return{noPublishedPosts:e&&!n.isError&&n.data===null,isChecking:e&&n.isLoading}}var a=e((()=>{n()}));export{i as n,a as t};
