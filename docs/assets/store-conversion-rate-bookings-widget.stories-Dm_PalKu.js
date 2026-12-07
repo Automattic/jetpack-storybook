@@ -1,0 +1,65 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{t}from"./jsx-runtime-CFwixLRt.js";import{R as n}from"./charts-provider-wYOXbHcO.js";import{a as r,c as i,d as a,i as o,l as s,o as c}from"./with-widget-canvas-BLFy-QNe.js";import{F as l,I as u,M as d,P as f,R as p,j as m,t as h,v as g}from"./reports-fbVlEtq-.js";import{n as _,t as v}from"./conversion-funnel-Ca0D-gGU.js";function y({attributes:e={}}){return(0,b.jsx)(n,{attributes:e,children:(0,b.jsx)(v,{filters:x})})}var b,x,S=e((()=>{m(),_(),h(),b=t(),x=[g]})),C,w,T,E,D,O,k,A,j,M=e((()=>{C=`woocommerce-analytics/store-conversion-rate-bookings`,w=`jpa/chart-bar`,T=`Store conversion rate - Bookings`,E=`Store conversion rate for booking products over the selected time period.`,D={content:`Track your booking conversion funnel from sessions to completed bookings over the selected time period.`},O=`bookings`,k=`framed`,A=`jetpack-woocommerce-stats-pkg`,j={name:C,icon:w,title:T,description:E,help:D,category:O,presentation:k,textdomain:A}}));function N({withComparison:e}){return(0,F.jsx)(y,{attributes:{reportParams:f({withComparison:e})}})}function P({withComparison:e,...t}){return(0,F.jsx)(s,{...t,widgetType:z,renderModule:L,renderComponent:y,attributes:{reportParams:f({withComparison:e})}})}var F,I,L,R,z,B,V,H,U,W,G,K,q,J,Y;e((()=>{d(),S(),M(),F=t(),{expect:I}=__STORYBOOK_MODULE_TEST__,p(),L=`storybook/store-conversion-rate-bookings`,R=l.sessionsByConversionRate,z=c(j),B={withComparison:{control:`boolean`,description:`Include previous-period comparison report params.`}},V={title:`Packages/WooCommerce Stats/Widgets/StoreConversionRateBookings`,component:y,tags:[`autodocs`],argTypes:B,parameters:{docs:{description:{component:`The "Store conversion rate - Bookings" widget. Draws the funnel of booking products from sessions through cart and checkout to purchase, each step as a share of sessions, with an optional previous-period delta on the rate. It reads the same report as the store funnel, with the bookings filter on the request.`}}}},H={render:N,args:{withComparison:!1},decorators:[o],play:async({canvasElement:e})=>{let t=r(e);await I(await t.findByText(`Sessions`)).toBeVisible(),await I(await t.findByText(`Purchase`)).toBeVisible(),await I(await t.findByText(`9.87%`)).toBeVisible()}},U={render:N,args:{withComparison:!0},decorators:[o]},W={render:N,args:{withComparison:!1},tags:[`!autodocs`],decorators:[o],...u(R,`loading`)},G={render:N,args:{withComparison:!1},tags:[`!autodocs`],decorators:[o],...u(R,`empty`)},K={render:N,args:{withComparison:!1},tags:[`!autodocs`],decorators:[o],...u(R,`error`)},q={render:N,args:{withComparison:!1},tags:[`!autodocs`],decorators:[o],...u(R,`error-retryable`)},J={tags:[`widget-dashboard`],render:e=>(0,F.jsx)(P,{...e}),args:{...i,withComparison:!0},argTypes:{...a,...B}},Y=[`Default`,`WithComparison`,`Loading`,`Empty`,`ErrorState`,`ErrorRetryable`,`WidgetDashboardWithWidget`],H.parameters={...H.parameters,docs:{...H.parameters?.docs,source:{originalSource:`{
+  render: renderStoreConversionRateBookingsWidget,
+  args: {
+    withComparison: false
+  },
+  decorators: [withWidgetCanvas],
+  play: async ({
+    canvasElement
+  }) => {
+    const canvas = withinWidgetCanvas(canvasElement);
+    await expect(await canvas.findByText('Sessions')).toBeVisible();
+    await expect(await canvas.findByText('Purchase')).toBeVisible();
+    // The bookings cart rate: the unfiltered report reads 12.87% here.
+    await expect(await canvas.findByText('9.87%')).toBeVisible();
+  }
+}`,...H.parameters?.docs?.source}}},U.parameters={...U.parameters,docs:{...U.parameters?.docs,source:{originalSource:`{
+  render: renderStoreConversionRateBookingsWidget,
+  args: {
+    withComparison: true
+  },
+  decorators: [withWidgetCanvas]
+}`,...U.parameters?.docs?.source}}},W.parameters={...W.parameters,docs:{...W.parameters?.docs,source:{originalSource:`{
+  render: renderStoreConversionRateBookingsWidget,
+  args: {
+    withComparison: false
+  },
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas],
+  ...forceWooReportState(CONVERSION_REPORT_PATH, 'loading')
+}`,...W.parameters?.docs?.source}}},G.parameters={...G.parameters,docs:{...G.parameters?.docs,source:{originalSource:`{
+  render: renderStoreConversionRateBookingsWidget,
+  args: {
+    withComparison: false
+  },
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas],
+  ...forceWooReportState(CONVERSION_REPORT_PATH, 'empty')
+}`,...G.parameters?.docs?.source}}},K.parameters={...K.parameters,docs:{...K.parameters?.docs,source:{originalSource:`{
+  render: renderStoreConversionRateBookingsWidget,
+  args: {
+    withComparison: false
+  },
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas],
+  ...forceWooReportState(CONVERSION_REPORT_PATH, 'error')
+}`,...K.parameters?.docs?.source}}},q.parameters={...q.parameters,docs:{...q.parameters?.docs,source:{originalSource:`{
+  render: renderStoreConversionRateBookingsWidget,
+  args: {
+    withComparison: false
+  },
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas],
+  ...forceWooReportState(CONVERSION_REPORT_PATH, 'error-retryable')
+}`,...q.parameters?.docs?.source}}},J.parameters={...J.parameters,docs:{...J.parameters?.docs,source:{originalSource:`{
+  tags: ['widget-dashboard'],
+  render: args => <StoreConversionRateBookingsDashboardStory {...args} />,
+  args: {
+    ...DEFAULT_WIDGET_DASHBOARD_STORY_ARGS,
+    withComparison: true
+  },
+  argTypes: {
+    ...widgetDashboardWithWidgetArgTypes,
+    ...storyControlArgTypes
+  }
+}`,...J.parameters?.docs?.source}}}}))();export{H as Default,G as Empty,q as ErrorRetryable,K as ErrorState,W as Loading,J as WidgetDashboardWithWidget,U as WithComparison,Y as __namedExportsOrder,V as default};
