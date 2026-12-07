@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{n as t}from"./metric-with-comparison-B3F0qGIY.js";var n=e((()=>{t()}));export{n as t};
