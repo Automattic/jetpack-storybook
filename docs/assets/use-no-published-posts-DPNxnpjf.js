@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{t,yn as n,z as r}from"./src-BjzIOmRe.js";function i(e){let t=n(r(),{enabled:e});return{noPublishedPosts:e&&!t.isError&&t.data===null,isChecking:e&&t.isLoading}}var a=e((()=>{t()}));export{i as n,a as t};
