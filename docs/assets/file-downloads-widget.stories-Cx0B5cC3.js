@@ -1,0 +1,55 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{n as t,t as n}from"./build-module-BXs6jvWf.js";import{t as r}from"./jsx-runtime-CFwixLRt.js";import{j as ee,t as i}from"./build-module-Dxhc9xxH.js";import{dn as te,fr as a,o}from"./src-Cw-vJ0XH.js";import{t as s}from"./src-BicbQ8Gn.js";import"./constants-wjHInbpH.js";import{R as c,S as ne,W as re,m as l}from"./charts-provider-DFa5K7q9.js";import{s as u}from"./src-BMVEhExo.js";import{t as d}from"./widget-state-uQoCENk0.js";import{r as f,t as p}from"./leaderboard-skeleton-1k0qUDWZ.js";import{d as m,l as h}from"./locations-D0-CwWl4.js";import{n as g,r as ie}from"./register-report-mocks-BSGiNtx7.js";import{n as ae,r as _}from"./with-story-router-DZonVhWa.js";import{c as v,d as y,i as b,l as x,o as S,r as oe,s as se,u as ce}from"./with-widget-canvas-CbqnxDLq.js";import{n as le,t as ue}from"./register-stats-mocks-DvpNEgnc.js";import{n as de,t as C}from"./force-stats-mock-state-CXBoAXFC.js";import{n as fe,t as pe}from"./use-no-views-empty-state-DDbij2L6.js";var w,T,E,me=e((()=>{w=`_root_19tfr_1`,T=`_content_19tfr_9`,E={root:w,content:T}}));function he(e){return e.map((e,t)=>({id:`${t}-${e.href??e.label}`,...h({label:e.label,media:{kind:`none`},action:m({href:e.href,hasChildren:!1})}),currentValue:e.value,previousValue:e.previousValue}))}function ge(e){return e.map(e=>({label:e.shortLabel??String(e.label??``),value:e.downloads,previousValue:e.previousDownloads,href:u(e.link,{allowRelative:!0})??void 0}))}function _e({rows:e=[],withComparison:n=!1}){return(0,k.jsx)(f,{data:he(e),withComparison:n,withOverlayLabel:!0,showLegend:!1,dataFormat:A,columns:{label:t(`Files`,`jetpack-premium-analytics-pkg`),metric:`downloads`}})}function D(){let{reportParams:e}=re(),{primary:n,comparisonRows:r,hasComparison:i,isLoading:a,isFetching:o,isError:s,refetch:c}=te(e,{maxRows:10}),u=(0,ee.useMemo)(()=>ge(r?.rows??[]),[r]),f=i,m=fe({isLoading:a,isError:s,isEmpty:u.length===0},t(`You don’t have downloads recorded yet.`,`jetpack-premium-analytics-pkg`));return l({csv:{exporter:ne,status:{isLoading:a,isError:n.isError},rowCount:u.length}}),(0,k.jsx)(`div`,{className:E.content,children:(0,k.jsx)(d,{isLoading:m.isLoading,isFetching:o,isError:u.length===0&&s,isEmpty:u.length===0,error:{description:t(`We couldn't load file downloads. Please try again in a moment.`,`jetpack-premium-analytics-pkg`),actions:[{label:t(`Retry`,`jetpack-premium-analytics-pkg`),onClick:c}]},empty:m.empty,renderLoading:(0,k.jsx)(p,{rows:10}),children:(0,k.jsx)(_e,{rows:u,withComparison:f})})})}function O({attributes:e={}}){return(0,k.jsx)(c,{attributes:e,children:(0,k.jsx)(`div`,{className:E.root,children:(0,k.jsx)(D,{})})})}var k,A,j=e((()=>{o(),i(),n(),s(),pe(),me(),k=r(),A={type:`number`,options:{useMultipliers:!0,decimals:0}}})),M,N,P,F,I,L,R,z,B,ve=e((()=>{M=`jpa/file-downloads`,N=`jpa/download`,P=`Top downloaded`,F=`Most downloaded files on your site.`,I={content:`The files your visitors downloaded most often, sorted by number of downloads.`,links:[{label:`Learn more`,href:`https://jetpack.com/support/jetpack-stats/`}]},L=`stats`,R=`framed`,z=[{id:`view-all`,label:`View all`,relevance:`high`,href:`admin.php?page=jetpack-premium-analytics-wp-admin&p=%2Freports%2Fdownloads`}],B={name:M,icon:N,title:P,description:F,help:I,category:L,presentation:R,actions:z}}));function V({withComparison:e}){return(0,U.jsx)(O,{attributes:{reportParams:a(e)}})}function H(e){return(0,U.jsx)(O,{attributes:{reportParams:a(!1,e)}})}function ye({withComparison:e,...t}){return(0,U.jsx)(x,{...t,widgetType:G,renderModule:W,renderComponent:O,attributes:{reportParams:a(e)}})}var U,W,G,K,q,J,Y,X,Z,Q,$;e((()=>{o(),g(),ue(),de(),ce(),ae(),se(),oe(),j(),ve(),U=r(),ie(),le(),W=`storybook/file-downloads`,G=S(B),K={title:`Packages/Premium Analytics/Widgets/FileDownloads`,component:O,tags:[`autodocs`],argTypes:{withComparison:{control:`boolean`,description:`Include previous-period comparison report params and deltas.`}},parameters:{docs:{description:{component:`The "File downloads" widget. Shows the most-downloaded files as a ranked leaderboard, using the global dashboard date range. Each row links to the file URL when available.`}}}},q={render:V,args:{withComparison:!1},decorators:[b,_]},J={render:V,args:{withComparison:!0},decorators:[b,_]},Y={render:()=>H(`last-90-days`),tags:[`!autodocs`],decorators:[b,_],beforeEach:()=>(C(`stats/file-downloads`,`loading`),()=>C(`stats/file-downloads`,null))},X={render:()=>H(`last-7-days`),tags:[`!autodocs`],decorators:[b,_],beforeEach:()=>(C(`stats/file-downloads`,`error`),()=>C(`stats/file-downloads`,null))},Z={render:()=>H(`last-365-days`),tags:[`!autodocs`],decorators:[b,_],beforeEach:()=>(C(`stats/file-downloads`,`empty`),()=>C(`stats/file-downloads`,null))},Q={tags:[`widget-dashboard`],render:e=>(0,U.jsx)(ye,{...e}),args:{...v,withComparison:!0},argTypes:{...y,withComparison:{control:`boolean`,description:`Include previous-period comparison report params and deltas.`}}},$=[`Default`,`WithComparison`,`Loading`,`Error`,`Empty`,`WidgetDashboardWithWidget`],q.parameters={...q.parameters,docs:{...q.parameters?.docs,source:{originalSource:`{
+  render: renderFileDownloadsWidget,
+  args: {
+    withComparison: false
+  },
+  decorators: [withWidgetCanvas, withStoryRouter]
+}`,...q.parameters?.docs?.source}}},J.parameters={...J.parameters,docs:{...J.parameters?.docs,source:{originalSource:`{
+  render: renderFileDownloadsWidget,
+  args: {
+    withComparison: true
+  },
+  decorators: [withWidgetCanvas, withStoryRouter]
+}`,...J.parameters?.docs?.source}}},Y.parameters={...Y.parameters,docs:{...Y.parameters?.docs,source:{originalSource:`{
+  render: () => renderFileDownloadsOnPreset('last-90-days'),
+  // Off the shared autodocs page — path-keyed override; see forceStatsMockState.
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState('stats/file-downloads', 'loading');
+    return () => forceStatsMockState('stats/file-downloads', null);
+  }
+}`,...Y.parameters?.docs?.source},description:{story:`First load: the fetch is in flight, so the widget shows its loading state. The
+mock is forced to never resolve for the duration of this story.`,...Y.parameters?.docs?.description}}},X.parameters={...X.parameters,docs:{...X.parameters?.docs,source:{originalSource:`{
+  render: () => renderFileDownloadsOnPreset('last-7-days'),
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState('stats/file-downloads', 'error');
+    return () => forceStatsMockState('stats/file-downloads', null);
+  }
+}`,...X.parameters?.docs?.source},description:{story:`The fetch failed: the widget shows its error state with a Retry action (which
+re-runs the query — still mocked as failing while this story is active).`,...X.parameters?.docs?.description}}},Z.parameters={...Z.parameters,docs:{...Z.parameters?.docs,source:{originalSource:`{
+  render: () => renderFileDownloadsOnPreset('last-365-days'),
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState('stats/file-downloads', 'empty');
+    return () => forceStatsMockState('stats/file-downloads', null);
+  }
+}`,...Z.parameters?.docs?.source},description:{story:`Resolved with no rows: the widget shows the generic empty state (the magnifier
+glyph and "We couldn’t find results for this time period.").`,...Z.parameters?.docs?.description}}},Q.parameters={...Q.parameters,docs:{...Q.parameters?.docs,source:{originalSource:`{
+  tags: ['widget-dashboard'],
+  render: args => <FileDownloadsDashboardStory {...args} />,
+  args: {
+    ...DEFAULT_WIDGET_DASHBOARD_STORY_ARGS,
+    withComparison: true
+  },
+  argTypes: {
+    ...widgetDashboardWithWidgetArgTypes,
+    withComparison: {
+      control: 'boolean',
+      description: 'Include previous-period comparison report params and deltas.'
+    }
+  }
+}`,...Q.parameters?.docs?.source}}}}))();export{q as Default,Z as Empty,X as Error,Y as Loading,Q as WidgetDashboardWithWidget,J as WithComparison,$ as __namedExportsOrder,K as default};
