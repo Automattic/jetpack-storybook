@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";function t(e){return e.every(e=>e.data.every(e=>e.value===0||e.value===null))}function n(e){return!e||e.length===0||e.every(e=>e.value===0)}function r(e){return e===`currency`?[0,4e3]:e===`percentage`?[0,1]:[0,80]}function i(){return(i=e((()=>{})))()}export{n as i,i as n,t as r,r as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{a as t,c as n,u as r}from"./build-module-yvmxnrBh.js";var i,a,o;function s(){return(s=e((()=>{n(),i=t(),a=`Asia/Tokyo`,o=e=>({...i,timezone:{...i.timezone,string:e}})})))()}function c(){r(o(a))}function l(){return(l=e((()=>{n(),s()})))()}export{s as i,l as n,a as r,c as t};

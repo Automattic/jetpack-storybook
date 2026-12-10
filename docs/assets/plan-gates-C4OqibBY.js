@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{a as t}from"./utils-QS1zDkCV.js";function n(e,t){return e&&Object.hasOwn(e,t)?e[t]:void 0}function r(e){return n(t()?.premium_analytics?.plan_gates?.locked_features,e)!==void 0}function i(e){return n(t()?.premium_analytics?.plan_gates?.locked_features,e)}function a(){return(a=e((()=>{})))()}export{a as n,r,i as t};

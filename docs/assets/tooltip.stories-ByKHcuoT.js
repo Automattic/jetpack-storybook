@@ -1,0 +1,31 @@
+import{n as e,r as t}from"./rolldown-runtime-DJdMvP4l.js";import{t as n}from"./jsx-runtime-D5R6NvLm.js";import{n as r,r as i}from"./line-chart-D4TbH88Z.js";import{i as a,n as o,r as s}from"./config-B53Afczh.js";var c=t({BelowAxis:()=>C,BelowAxisDefaultRenderer:()=>w,CrosshairHorizontal:()=>_,CrosshairVertical:()=>g,Crosshairs:()=>h,Custom:()=>v,Default:()=>p,InsideClippingCard:()=>x,NoTooltips:()=>m,WiderThanClippingCard:()=>S,__namedExportsOrder:()=>T,default:()=>u}),l,u,d,f,p,m,h,g,_,v,y,b,x,S,C,w,T;function E(){return(E=e((()=>{i(),o(),l=n(),u={...s,title:`JS Packages/Charts Library/Charts/Line Chart/Tooltips`,component:s.component},d=e=>(0,l.jsx)(r,{...e}),f={...a},p=d.bind({}),p.args={...f},m=d.bind({}),m.args={...f,withTooltips:!1},h=d.bind({}),h.args={...f,withTooltipCrosshairs:{showVertical:!0,showHorizontal:!0}},g=d.bind({}),g.args={...f,withTooltipCrosshairs:{showVertical:!0}},_=d.bind({}),_.args={...f,withTooltipCrosshairs:{showHorizontal:!0}},v=d.bind({}),v.args={...f,renderTooltip:({tooltipData:e})=>{let t=e?.nearestDatum?.datum;if(!t)return null;let n=Object.entries(e?.datumByKey||{}).map(([e,{datum:t}])=>({key:e,value:t.value})).sort((e,t)=>t.value-e.value);return(0,l.jsxs)(`div`,{children:[(0,l.jsxs)(`h3`,{children:[t?.date?.toLocaleDateString(),` 💯 `]}),(0,l.jsx)(`table`,{style:{border:`1px solid black`,borderCollapse:`collapse`},children:(0,l.jsx)(`tbody`,{children:n.map(e=>(0,l.jsxs)(`tr`,{style:{border:`1px solid black`},children:[(0,l.jsx)(`td`,{style:{border:`1px solid black`},children:e.key}),(0,l.jsx)(`td`,{children:e.value})]},e.key))})})]})}},y=e=>({tooltipData:t})=>{let n=t?.nearestDatum?.datum;return n?(0,l.jsxs)(`div`,{style:{minWidth:e},children:[(0,l.jsx)(`strong`,{children:n.date?.toLocaleDateString()}),(0,l.jsx)(`div`,{children:Object.entries(t?.datumByKey||{}).map(([e,{datum:t}])=>`${e}: ${t.value}`).join(` · `)})]}):null},b=({cardWidth:e,tooltipMinWidth:t})=>(0,l.jsxs)(`div`,{style:{width:e,padding:24,boxSizing:`border-box`,overflow:`hidden`,border:`1px solid #ccc`,borderRadius:8},children:[(0,l.jsx)(`h4`,{style:{margin:`0 0 12px`},children:`Card with overflow: hidden`}),(0,l.jsx)(r,{...f,width:e-48,height:220,renderTooltip:y(t)})]}),x=b.bind({}),x.args={cardWidth:400,tooltipMinWidth:260},x.parameters={docs:{description:{story:`The box is wider than half the chart, so near the middle it fits on neither side. It leaves the chart and stops at the edge of the card instead of being cut off.`}}},S=b.bind({}),S.args={cardWidth:240,tooltipMinWidth:320},S.parameters={docs:{description:{story:`The box is wider than the whole card. It is pinned to the left edge of the card, so its start is always visible, and the card cuts the rest off. Nothing inside the chart can render outside an ancestor that hides its overflow.`}}},C=d.bind({}),C.args={...f,height:220,tooltipPlacement:`below-axis`,renderTooltip:y(120),withTooltipCrosshairs:{showVertical:!0,verticalStyle:{strokeWidth:40,strokeOpacity:.12}}},C.parameters={docs:{description:{story:`Hover a datum or focus the chart and use the arrow keys. A broad translucent crosshair highlights the active column. The tooltip stays below the x-axis label band and can extend past the chart. Its pointer touches the bottom of that band. At horizontal edges, the panel shifts while its pointer stays anchored to the datum.`}}},w=d.bind({}),w.args={...C.args,renderTooltip:void 0},w.parameters={docs:{description:{story:`See [Below-Axis Tooltips](?path=/docs/js-packages-charts-library-charts-line-chart--docs#below-axis-tooltips) for default renderer styling.`}}},T=[`Default`,`NoTooltips`,`Crosshairs`,`CrosshairVertical`,`CrosshairHorizontal`,`Custom`,`InsideClippingCard`,`WiderThanClippingCard`,`BelowAxis`,`BelowAxisDefaultRenderer`],p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`args => <LineChart {...args} />`,...p.parameters?.docs?.source}}},m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`args => <LineChart {...args} />`,...m.parameters?.docs?.source}}},h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`args => <LineChart {...args} />`,...h.parameters?.docs?.source}}},g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`args => <LineChart {...args} />`,...g.parameters?.docs?.source}}},_.parameters={..._.parameters,docs:{..._.parameters?.docs,source:{originalSource:`args => <LineChart {...args} />`,..._.parameters?.docs?.source}}},v.parameters={...v.parameters,docs:{...v.parameters?.docs,source:{originalSource:`args => <LineChart {...args} />`,...v.parameters?.docs?.source}}},x.parameters={...x.parameters,docs:{...x.parameters?.docs,source:{originalSource:`({
+  cardWidth,
+  tooltipMinWidth
+}) => <div style={{
+  width: cardWidth,
+  padding: 24,
+  boxSizing: 'border-box',
+  overflow: 'hidden',
+  border: '1px solid #ccc',
+  borderRadius: 8
+}}>
+        <h4 style={{
+    margin: '0 0 12px'
+  }}>Card with overflow: hidden</h4>
+        <LineChart {...tooltipStoryArgs} width={cardWidth - 48} height={220} renderTooltip={renderWideTooltip(tooltipMinWidth)} />
+    </div>`,...x.parameters?.docs?.source}}},S.parameters={...S.parameters,docs:{...S.parameters?.docs,source:{originalSource:`({
+  cardWidth,
+  tooltipMinWidth
+}) => <div style={{
+  width: cardWidth,
+  padding: 24,
+  boxSizing: 'border-box',
+  overflow: 'hidden',
+  border: '1px solid #ccc',
+  borderRadius: 8
+}}>
+        <h4 style={{
+    margin: '0 0 12px'
+  }}>Card with overflow: hidden</h4>
+        <LineChart {...tooltipStoryArgs} width={cardWidth - 48} height={220} renderTooltip={renderWideTooltip(tooltipMinWidth)} />
+    </div>`,...S.parameters?.docs?.source}}},C.parameters={...C.parameters,docs:{...C.parameters?.docs,source:{originalSource:`args => <LineChart {...args} />`,...C.parameters?.docs?.source}}},w.parameters={...w.parameters,docs:{...w.parameters?.docs,source:{originalSource:`args => <LineChart {...args} />`,...w.parameters?.docs?.source}}}})))()}export{E as n,c as r,w as t};

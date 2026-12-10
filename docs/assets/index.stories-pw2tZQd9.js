@@ -1,0 +1,4 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./jsx-runtime-D5R6NvLm.js";import{n,t as r}from"./marked-lines-Bg5P4vvz.js";var i,a,o,s;function c(){return(c=e((()=>{n(),i=t(),a={title:`JS Packages/Components/Marked Lines`,component:r},o=e=>(0,i.jsx)(r,{context:{...e.lines,marks:e.marks}}),o.args={lines:{10:`add :: Num a => a -> a -> a`,11:`add = (+)`,15:`solve a b = solution`,16:`	where`,17:`		solution = sum parts`,18:`		{- 💩 indices are in UCS-2 code units -}`,19:`		sum = foldl add 0`,20:`		parts = foo a b`,58:`{- lines need not be contiguous -}`},marks:{11:[[6,9]],18:[[23,28]],19:[[2,5],[14,17]]}},s=[`Default`],o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`args => <MarkedLines context={{
+  ...args.lines,
+  marks: args.marks
+}} />`,...o.parameters?.docs?.source}}}})))()}c();export{o as Default,s as __namedExportsOrder,a as default};

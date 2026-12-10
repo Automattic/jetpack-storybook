@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{a as t,n}from"./src-BZLesMDR.js";var r;function i(){return(i=e((()=>{t(),r=e=>n(e/100,{numberFormatOptions:{style:`percent`,minimumFractionDigits:0,maximumFractionDigits:2}})})))()}export{i as n,r as t};

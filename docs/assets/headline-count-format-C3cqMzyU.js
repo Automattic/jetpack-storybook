@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";var t;function n(){return(n=e((()=>{t={type:`number`,options:{useMultipliers:!0},preferExact:!0}})))()}export{n,t};

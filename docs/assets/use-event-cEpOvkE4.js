@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{n as t,t as n}from"./react-CkfAI8i4.js";function r(e){let t=(0,n.useRef)(()=>{throw Error("Callbacks created with `useEvent` cannot be called during rendering.")});return(0,n.useInsertionEffect)(()=>{t.current=e}),(0,n.useCallback)((...e)=>t.current?.(...e),[])}function i(){return(i=e((()=>{t()})))()}export{r as n,i as t};

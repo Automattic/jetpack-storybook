@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./react--9Fv05TL.js";import{r as n,t as r}from"./global-charts-provider-BPDtzl87.js";import{b as i,v as a}from"./chart-scope-context-B5myG2Ns.js";var o,s;function c(){return(c=e((()=>{o=t(),i(),n(),s=()=>(0,o.useContext)(r)?void 0:a})))()}export{s as n,c as t};

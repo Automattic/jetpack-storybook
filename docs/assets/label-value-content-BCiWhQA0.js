@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./jsx-runtime-D5R6NvLm.js";import{a as n,n as r}from"./src-BZLesMDR.js";var i,a;function o(){return(o=e((()=>{n(),i=t(),a=({data:e})=>(0,i.jsxs)(i.Fragment,{children:[e.label,`: `,e.valueDisplay||r(e.value)]})})))()}export{o as n,a as t};

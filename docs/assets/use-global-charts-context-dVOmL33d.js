@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./react--9Fv05TL.js";import{r as n,t as r}from"./global-charts-provider-BPDtzl87.js";var i,a;function o(){return(o=e((()=>{i=t(),n(),a=()=>{let e=(0,i.useContext)(r);if(!e)throw Error(`useGlobalChartsContext must be used within a GlobalChartsProvider`);return e}})))()}export{a as n,o as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{i as t,l as n,r}from"./add-query-args-PN6umue5.js";function i(e,...t){let i=e.replace(/^[^#]*/,``);e=e.replace(/#.*/,``);let a=e.indexOf(`?`);if(a===-1)return e+i;let o=r(e),s=e.substr(0,a);t.forEach(e=>delete o[e]);let c=n(o);return(c?s+`?`+c:s)+i}function a(){return(a=e((()=>{t()})))()}export{i as n,a as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{n as t,t as n}from"./parseISO-BllLQ-t3.js";function r(e){let n=e?.slice(0,10);return n&&/^\d{4}-\d{2}-\d{2}$/.test(n)&&!Number.isNaN(t(n).getTime())?n:void 0}function i(e,t){let n=r(e),i=r(t);return n&&i?{from:n,to:i}:void 0}function a(){return(a=e((()=>{n()})))()}export{r as n,i as r,a as t};

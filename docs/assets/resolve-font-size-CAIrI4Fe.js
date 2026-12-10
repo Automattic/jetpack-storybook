@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";var t,n;function r(){return(r=e((()=>{t=e=>Number.isFinite(e)&&e>=0?e:void 0,n=e=>{if(typeof e==`number`)return t(e);if(typeof e==`string`){let n=e.trim().match(/^\+?((?:\d*\.)?\d+)(px)?$/);return n?t(parseFloat(n[1])):void 0}}})))()}export{n,r as t};

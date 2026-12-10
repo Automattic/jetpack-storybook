@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./jsx-runtime-D5R6NvLm.js";var n;function r(){return(r=e((()=>{n={"section-hero":`_section-hero_rx9ai_1`}})))()}var i,a;function o(){return(o=e((()=>{r(),i=t(),a=({children:e})=>(0,i.jsx)(`div`,{className:n[`section-hero`],children:e})})))()}export{o as n,a as t};

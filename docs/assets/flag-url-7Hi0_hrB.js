@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";function t(e){return!e||e.length!==2?null:`https://cdn.jsdelivr.net/npm/flag-icons@7.5.0/flags/4x3/${e.toLowerCase()}.svg`}function n(){return(n=e((()=>{})))()}export{n,t};

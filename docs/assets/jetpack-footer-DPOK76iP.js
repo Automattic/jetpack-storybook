@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./jsx-runtime-D5R6NvLm.js";import{n,t as r}from"./jetpack-footer-BjGYi7zz.js";var i,a;function o(){return(o=e((()=>{n(),i=t(),a=e=>(0,i.jsx)(r,{...e})})))()}export{o as n,a as t};

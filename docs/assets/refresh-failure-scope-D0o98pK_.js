@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";function t(e){return(e.isPending||e.isPlaceholderData)&&(e.isFetching||e.isPaused)}function n(e){return{...e,isLoading:t(e)}}function r(){return(r=e((()=>{})))()}var i;function a(){return(a=e((()=>{i={refreshNotice:!0}})))()}export{n as a,t as i,a as n,r,i as t};

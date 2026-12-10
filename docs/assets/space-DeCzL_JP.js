@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";function t(e){if(e===void 0)return;if(!e)return`0`;let t=typeof e==`number`?e:Number(e);return typeof window<`u`&&window.CSS?.supports?.(`margin`,e.toString())||Number.isNaN(t)?e.toString():`calc(${n} * ${e})`}var n;function r(){return(r=e((()=>{n=`4px`})))()}export{t as n,r as t};

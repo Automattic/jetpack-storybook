@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{n as t,t as n}from"./react-CkfAI8i4.js";function r(e,t){let r=(0,n.useRef)(void 0);return(0,n.useCallback)(t=>{t?r.current=e(t):r.current&&r.current()},t)}function i(){return(i=e((()=>{t()})))()}export{r as n,i as t};

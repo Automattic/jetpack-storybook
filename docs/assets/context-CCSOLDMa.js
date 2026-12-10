@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./react--9Fv05TL.js";function n(){let e=(0,r.useContext)(i);if(!e)throw Error(`useWidgetRootContext must be used within a WidgetRoot component`);return e}var r,i;function a(){return(a=e((()=>{r=t(),i=(0,r.createContext)(null)})))()}export{a as n,n as r,i as t};

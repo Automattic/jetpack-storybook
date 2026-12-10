@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";function t(e,t){return e?.length?e:t.map(e=>({color:e.color??``}))}function n(e,t){return e.map((e,n)=>{let r=t[n]??t[0];return{...e,color:r?.color||e.color}})}function r(){return(r=e((()=>{})))()}export{r as n,t as r,n as t};

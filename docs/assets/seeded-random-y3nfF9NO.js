@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";function t(e){let t=e;return()=>(t=(t*9301+49297)%233280,t/233280)}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
