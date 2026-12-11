@@ -1,3 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./jsx-runtime-D5R6NvLm.js";import{i as n,r}from"./react-DjmfYYgO.js";import{c as i,l as a,n as o,o as s}from"./blocks-zHCiMMAO.js";import{n as c,r as l,t as u}from"./index.stories-B4p0Aqj3.js";function d(e){let t={h1:`h1`,...n(),...e.components};return(0,p.jsxs)(p.Fragment,{children:[(0,p.jsx)(s,{of:u}),`
-`,(0,p.jsx)(t.h1,{id:`posterpanel`,children:`PosterPanel`}),`
-`,(0,p.jsx)(o,{withSource:`open`,children:(0,p.jsx)(i,{id:`packages-videopress-block-editor-poster-panel--default`})})]})}function f(e={}){let{wrapper:t}={...n(),...e.components};return t?(0,p.jsx)(t,{...e,children:(0,p.jsx)(d,{...e})}):d(e)}var p;function m(){return(m=e((()=>{p=t(),r(),a(),l(),c()})))()}m();export{f as default};
