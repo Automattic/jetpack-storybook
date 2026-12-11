@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./jsx-runtime-D5R6NvLm.js";import{n,t as r}from"./report-scope-FGmKxIsO.js";var i,a,o,s;function c(){return(c=e((()=>{n(),i=t(),{action:a}=__STORYBOOK_MODULE_ACTIONS__,o=a(`openPeriod`),s=e=>(0,i.jsx)(r,{openPeriod:o,children:(0,i.jsx)(e,{})})})))()}export{s as n,c as t};

@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{n as t,t as n}from"./useQuery-C29riUtY.js";import{a as r,n as i,t as a}from"./refresh-failure-scope-D0o98pK_.js";function o(e,t){return t?.enabled!==!1&&e.enabled}function s(e,n){return r(t({...e,enabled:o(e,n),meta:{...e.meta,...a}}))}function c(){return(c=e((()=>{n(),i()})))()}export{c as n,s as r,o as t};

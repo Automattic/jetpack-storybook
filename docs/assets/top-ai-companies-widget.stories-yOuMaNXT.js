@@ -1,0 +1,47 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./react--9Fv05TL.js";import{d as n,n as r,t as i}from"./build-module-7XocEGT8.js";import{t as a}from"./jsx-runtime-D5R6NvLm.js";import{d as o,n as s,r as c,u as l}from"./register-report-mocks-lQNpP5XF.js";import{c as u,d,i as f,o as p,p as m,r as h,s as ee,u as te}from"./with-widget-canvas-Cq4J_blx.js";import{n as ne,r as g}from"./with-story-router-E2qnH5ca.js";import{Q as re,d as ie,et as ae,h as oe,l as se,m as _,p as ce,u as le}from"./use-site-day-BzK_pneB.js";import{n as ue,t as de}from"./use-report-actions-B9yEz_lS.js";import{i as fe,n as pe}from"./use-stats-report-jj49UODv.js";import{T as me,w as he}from"./fetch-stats-report-rows-ZC34fc9e.js";import{a as ge,i as v,s as _e}from"./edge-window-B2z0JHtx.js";import{n as ve,r as ye,t as be}from"./use-edge-scope-DCjbM8T2.js";import{i as xe,o as Se}from"./report-params-C2akcjvC.js";import{n as Ce,t as we}from"./use-widget-navigation-search-fdVw76d7.js";import{n as Te,t as Ee}from"./describe-error-B09sPGBG.js";import{n as De,r as Oe}from"./context-CCSOLDMa.js";import{n as ke,t as Ae}from"./leaderboard-BGXCRaFb.js";import{i as y,n as je,r as Me,t as Ne}from"./ai-companies-BIbc-z1W.js";import{n as Pe,t as Fe}from"./register-stats-mocks-pcHXdXp4.js";import{n as Ie,t as b}from"./force-stats-mock-state-BnvoOz4w.js";function Le(e,t){let n=ve(e),r=fe(me,_e(n.params),`ai-companies`,{...t,enabled:t?.enabled!==!1&&n.isReady,mergeComparisonRows:oe});return ye(r,n)}function x(){return(x=e((()=>{_(),v(),he(),be(),pe()})))()}function Re(e){if(e!==`unknown`&&ie(e))return{to:`/report/$kind/$id`,params:{kind:`ai-company`,id:e},search:S}}var S;function C(){return(C=e((()=>{_(),le(),xe(),a(),S=e=>Se(e)})))()}function ze(e,t){let n=Re(e.key);return n?{kind:`static`,link:{...n,search:t}}:void 0}function Be(e,t){return{id:e.key,label:Me(e),value:e.requests,previousValue:e.previousValue,action:ze(e,t),figures:{blocked:{value:e.blocked,previousValue:e.previousBlocked}},childrenLabel:r(`Bots`,`jetpack-premium-analytics-pkg`),childrenHaveComparison:e.botsHaveComparison,children:e.bots.map(t=>({id:`${e.key}/${t.name}`,label:je(t),value:t.requests,previousValue:t.previousValue,figures:{blocked:{value:t.blocked,previousValue:t.previousBlocked}}}))}}function w(e,t){if(e.some(e=>t(e)!==void 0))return e.reduce((e,n)=>e+(t(n)??0),0)}function Ve(e,t){let n=e=>Be(e,t),r=e.find(e=>e.key===ce),i=e.filter(e=>e!==r).map(n);return r&&i.push({...n(r),pinned:`end`}),i}function He(e){return{id:T,label:r(`Other companies`,`jetpack-premium-analytics-pkg`),value:e.reduce((e,t)=>e+t.value,0),previousValue:w(e,e=>e.previousValue),figures:{blocked:{value:e.reduce((e,t)=>e+(t.figures?.blocked?.value??0),0),previousValue:w(e,e=>e.figures?.blocked?.previousValue)}},childrenLabel:r(`Companies`,`jetpack-premium-analytics-pkg`),children:e.map(e=>({...e,pinned:void 0})),childrenHaveComparison:e.some(e=>e.previousValue!==void 0)}}var T;function Ue(){return(Ue=e((()=>{_(),C(),y(),i(),T=`other-companies`})))()}var E,D;function O(){return(O=e((()=>{E=`_root_1lmof_1`,D={root:E}})))()}function We(e){return e.id===`other-companies`?r(`View the other companies`,`jetpack-premium-analytics-pkg`):n(r(`View the bots of %s`,`jetpack-premium-analytics-pkg`),e.label)}function Ge(){let{reportParams:e}=Oe(),{comparisonRows:t,hasComparison:n,isLoading:i,isFetching:a,isError:o,error:s,refetch:c}=Le(e),l=ge(e),u=l?void 0:t?.rows,d=Ce(),f=(0,A.useMemo)(()=>Ve(u??[],d),[u,d]),p=se(e.post_id)>0;ue(p?{}:{report:`ai-companies`,csv:{exporter:Ne,status:{isLoading:i,isError:o},rowCount:f.length}});let m=(0,A.useMemo)(()=>({label:r(`Companies`,`jetpack-premium-analytics-pkg`),metric:`crawl-requests`,figures:[`blocked`]}),[]),h=(0,A.useMemo)(()=>({backLabel:r(`All AI companies`,`jetpack-premium-analytics-pkg`),rowAriaLabel:We}),[]);return(0,j.jsx)(`div`,{className:D.root,children:(0,j.jsx)(Ae,{rows:f,status:{isLoading:i,isFetching:a,isError:o&&!f.length,hasComparison:n,refetch:c},error:Ee(s,{retryDescription:r(`We couldn't load the AI companies. Please try again in a moment.`,`jetpack-premium-analytics-pkg`),onRetry:c}),empty:l?{description:r(`Requests are available for up to a year at a time. Choose a shorter period.`,`jetpack-premium-analytics-pkg`)}:void 0,columns:m,drillDown:h,overflowRow:He})})}function k({attributes:e={},setError:t}){return(0,j.jsx)(l,{attributes:e,setError:t,children:(0,j.jsx)(Ge,{})})}var A,j;function M(){return(M=e((()=>{v(),x(),ke(),o(),y(),Te(),de(),we(),De(),i(),A=t(),Ue(),O(),j=a()})))()}var N,P,F,I,L,R,z,B;function V(){return(V=e((()=>{N=`ai-traffic/top-ai-companies`,P=`jpa/cloud`,F=`Top AI companies`,I=`The AI companies whose bots were served the most requests.`,L={content:`The AI companies whose bots were served the most requests on your site. Crawl requests count only the requests we served. Requests we blocked are shown separately, in red. Open a company to see its bots. Company totals include requests from the company's search crawler, such as Googlebot or Bingbot, because the same crawl supplies its AI. Those requests are counted under Search engines in Bot activity and are not part of AI bot requests.`},R=`traffic`,z=`framed`,B={name:N,icon:P,title:F,description:I,help:L,category:R,presentation:z}})))()}function H(e,t=!1){return(0,U.jsx)(k,{attributes:{reportParams:re(t,e)}})}function Ke(e){return(0,U.jsx)(k,{...e})}var U,W,G,qe,Je,K,q,J,Y,X,Z,Q,Ye;function $(){return($=e((()=>{ae(),d(),ee(),h(),s(),Fe(),Ie(),ne(),M(),V(),U=a(),c(),Pe(),W=`storybook/top-ai-companies`,G=`stats/ua-queries`,qe=p(B),Je={title:`Packages/Premium Analytics/Widgets/Top AI companies`,component:k,tags:[`autodocs`],parameters:{docs:{description:{component:`The "Top AI companies" widget of the AI tab. Ranks the AI companies by the requests their bots were served in the dashboard date range, blocked ones aside; a company opens onto its bots, the companies past the row limit fold into one row, and bots with no known owner come last.`}}}},K={render:()=>H(`last-30-days`),decorators:[f,g]},q={render:()=>H(`last-30-days`,!0),decorators:[f,g]},J={render:()=>H(`last-90-days`),tags:[`!autodocs`],decorators:[f,g],beforeEach:()=>(b(G,`loading`),()=>b(G,null))},Y={render:()=>H(`last-7-days`),tags:[`!autodocs`],decorators:[f,g],beforeEach:()=>(b(G,`error`),()=>b(G,null))},X={render:()=>H(`last-12-months`),tags:[`!autodocs`],decorators:[f,g],beforeEach:()=>(b(G,`error-retryable`),()=>b(G,null))},Z={render:()=>H(`last-year`),tags:[`!autodocs`],decorators:[f,g],beforeEach:()=>(b(G,`empty`),()=>b(G,null))},Q={tags:[`widget-dashboard`],render:e=>(0,U.jsx)(te,{...e,widgetType:qe,renderModule:W,renderComponent:Ke,attributes:{reportParams:re(!1)}}),args:u,argTypes:m},Ye=[`Default`,`WithComparison`,`Loading`,`Error`,`ErrorRetryable`,`Empty`,`WidgetDashboardWithWidget`],K.parameters={...K.parameters,docs:{...K.parameters?.docs,source:{originalSource:`{
+  render: () => renderOnPreset('last-30-days'),
+  decorators: [withWidgetCanvas, withStoryRouter]
+}`,...K.parameters?.docs?.source}}},q.parameters={...q.parameters,docs:{...q.parameters?.docs,source:{originalSource:`{
+  render: () => renderOnPreset('last-30-days', true),
+  decorators: [withWidgetCanvas, withStoryRouter]
+}`,...q.parameters?.docs?.source}}},J.parameters={...J.parameters,docs:{...J.parameters?.docs,source:{originalSource:`{
+  render: () => renderOnPreset('last-90-days'),
+  // Off the shared autodocs page — path-keyed override; see forceStatsMockState.
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState(ENDPOINT, 'loading');
+    return () => forceStatsMockState(ENDPOINT, null);
+  }
+}`,...J.parameters?.docs?.source}}},Y.parameters={...Y.parameters,docs:{...Y.parameters?.docs,source:{originalSource:`{
+  render: () => renderOnPreset('last-7-days'),
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState(ENDPOINT, 'error');
+    return () => forceStatsMockState(ENDPOINT, null);
+  }
+}`,...Y.parameters?.docs?.source}}},X.parameters={...X.parameters,docs:{...X.parameters?.docs,source:{originalSource:`{
+  render: () => renderOnPreset('last-12-months'),
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState(ENDPOINT, 'error-retryable');
+    return () => forceStatsMockState(ENDPOINT, null);
+  }
+}`,...X.parameters?.docs?.source}}},Z.parameters={...Z.parameters,docs:{...Z.parameters?.docs,source:{originalSource:`{
+  render: () => renderOnPreset('last-year'),
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState(ENDPOINT, 'empty');
+    return () => forceStatsMockState(ENDPOINT, null);
+  }
+}`,...Z.parameters?.docs?.source}}},Q.parameters={...Q.parameters,docs:{...Q.parameters?.docs,source:{originalSource:`{
+  tags: ['widget-dashboard'],
+  render: args => <WidgetDashboardWithWidgetStory {...args} widgetType={storyWidgetType} renderModule={RENDER_MODULE} renderComponent={DashboardRender as ComponentType<WidgetRenderProps<unknown>>} attributes={{
+    reportParams: getDefaultQueryParams(false)
+  }} />,
+  args: DEFAULT_WIDGET_DASHBOARD_STORY_ARGS,
+  argTypes: widgetDashboardWithWidgetArgTypes
+}`,...Q.parameters?.docs?.source}}}})))()}$();export{K as Default,Z as Empty,Y as Error,X as ErrorRetryable,J as Loading,Q as WidgetDashboardWithWidget,q as WithComparison,Ye as __namedExportsOrder,Je as default};

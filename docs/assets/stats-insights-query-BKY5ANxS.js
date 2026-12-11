@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{h as t,m as n}from"./with-widget-canvas-Cq4J_blx.js";var r;function i(){return(i=e((()=>{n(),r=(e={})=>t({name:`insights`,version:`1.1`,endpoint:`stats/insights`,params:e,sanitizer:`insights`})})))()}export{r as n,i as t};

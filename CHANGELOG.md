@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 2.0.3-alpha - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Add a "Site plan" toolbar control that the stories mocking a site follow.
+
 ## 2.0.2 - 2026-12-11
 ### Changed
 - Add a "Widget sizes" toolbar control that the Premium Analytics widget stories follow.
