@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Add a "Site plan" toolbar control that the stories mocking a site follow.
 
+### Fixed
+- Premium Analytics: Read the internal packages from source again, so a story never runs a stale build.
+
 ## 2.0.2 - 2026-12-11
 ### Changed
 - Add a "Widget sizes" toolbar control that the Premium Analytics widget stories follow.
