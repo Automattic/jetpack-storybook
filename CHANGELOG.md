@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Add a "Site plan" toolbar control that the stories mocking a site follow.
+- Update package dependencies.
 
 ### Fixed
 - Premium Analytics: Read the internal packages from source again, so a story never runs a stale build.
