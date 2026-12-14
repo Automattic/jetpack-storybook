@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./react--9Fv05TL.js";import{a as n,o as r}from"./with-story-router-DaIThrhi.js";import{i,o as a}from"./report-params-C9eGAYpL.js";function o(){let e=r();return(0,s.useCallback)(t=>({...a(t),...e}),[e])}var s;function c(){return(c=e((()=>{i(),s=t(),n()})))()}export{o as n,c as t};

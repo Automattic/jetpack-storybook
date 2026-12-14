@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{n as t,r as n}from"./use-stats-query-wH86FxmO.js";import{n as r,t as i}from"./latest-post-query-C9tscVQT.js";function a(e){let t=n(r(),{enabled:e});return{noPublishedPosts:e&&!t.isError&&t.data===null,isChecking:e&&t.isLoading}}function o(){return(o=e((()=>{i(),t()})))()}export{a as n,o as t};
