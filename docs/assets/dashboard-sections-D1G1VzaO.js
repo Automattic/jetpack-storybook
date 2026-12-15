@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{a as t}from"./utils-QS1zDkCV.js";function n(e){let n=t()?.premium_analytics?.sections;return!Array.isArray(n)||n.includes(e)}function r(){return n(i)}var i;function a(){return(a=e((()=>{i=`traffic`})))()}export{n,r,a as t};
