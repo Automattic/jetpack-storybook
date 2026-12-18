@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Add a "Site connection" toolbar control that the stories mocking a site follow.
+- Add a "Site data source" toolbar control, and a "Data served by" list of where each report of a story came from.
 - Add a "Site plan" toolbar control that the stories mocking a site follow.
 - Update package dependencies.
 
