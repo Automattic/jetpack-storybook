@@ -1,0 +1,79 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{d as t,n,t as r}from"./build-module-7XocEGT8.js";import{t as i}from"./jsx-runtime-D5R6NvLm.js";import{n as a,t as o}from"./react-CkfAI8i4.js";import{t as s}from"./src-BYs1Y306.js";import{t as c}from"./stack-yGOB8b0K.js";import{d as l,n as u,r as d,u as f}from"./register-report-mocks-Bh31N8fC.js";import{B as p,V as m,c as h,d as g,i as _,o as ee,p as v,r as y,s as b,u as te}from"./with-widget-canvas-BQjMREwU.js";import{n as ne,t as re}from"./disabled-DbGzgmOG.js";import{n as x,t as S}from"./clean-for-slug-BHjC974o.js";import{n as C,r as w}from"./with-story-router-WqRf0S0m.js";import{i as ie,n as ae,r as T,t as oe}from"./locations-geo-chart-2KGX9AT9.js";import{Q as E,et as D}from"./use-site-day-DJ1hfTBZ.js";import{S as se,n as ce,t as le,x as ue}from"./use-report-actions-DsJn9i9C.js";import{n as de,r as fe,t as pe}from"./use-stats-report-IG4ULuVd.js";import{F as me,P as he,_ as ge,c as _e}from"./fetch-stats-report-rows-CWjcRF3d.js";import{n as ve,r as O}from"./plan-gates-C4OqibBY.js";import{t as ye}from"./flag-url-7Hi0_hrB.js";import{n as be,t as xe}from"./describe-error-D1TehpJo.js";import{n as Se,t as Ce}from"./widget-state-Cwk7qe7B.js";import{n as we,r as Te}from"./context-CCSOLDMa.js";import{i as Ee,n as De,r as Oe,t as ke}from"./widget-back-link-D7Ka5K_O.js";import{n as Ae,t as je}from"./leaderboard-chart-Sx00W5eT.js";import{n as Me,r as Ne}from"./leaderboard-row-CizqGbOC.js";import{n as Pe,r as Fe}from"./locked-widget-Qkq0S95b.js";import{n as Ie,t as Le}from"./register-stats-mocks-THtiHKyb.js";import{n as Re,t as k}from"./force-stats-mock-state-Bztj9QYD.js";import{n as ze,t as Be}from"./use-no-views-empty-state-Dr2lEW93.js";var A;function j(){return(j=e((()=>{p(),he(),de(),A=pe({queryFactory:me,reportSlug:`locations`,mergeComparisonRows:m,getOptions:fe})})))()}function M(e){return F[e]}function Ve(e){switch(e){case`regions`:return n(`Region`,`jetpack-premium-analytics-pkg`);case`cities`:return n(`City`,`jetpack-premium-analytics-pkg`);default:return n(`Country`,`jetpack-premium-analytics-pkg`)}}function He(e){switch(e){case`regions`:return n(`Regions`,`jetpack-premium-analytics-pkg`);case`cities`:return n(`Cities`,`jetpack-premium-analytics-pkg`);default:return n(`Countries`,`jetpack-premium-analytics-pkg`)}}function Ue(e){return e!==`countries`}function We(e){return(e??[]).map(e=>{let t=String(e.label??``);return{id:`${e.countryCode??``}:${t}`,label:t,countryCode:e.countryCode,countryFull:e.countryFull??e.countryCode??``,views:e.views,previousViews:e.previousViews,coordinates:e.coordinates}})}function Ge(e,t,n){return{...e,max:0,summarize:1,period:`day`,geoMode:P[t],...N(n),...ue(e)}}function N(e){return{...e?{filter_by_country:e.country}:{},...e?.region?{filter_by_region:e.region}:{}}}function Ke(e,t){return{filenamePrefix:[`locations`,e,t?.country,t?.region].map(e=>S(e??``)).filter(Boolean).join(`-`),hasDateRange:!0,fetchItems:async n=>We(await _e(Ge(n,e,t))),toCsvRows:e=>[...e].sort(I),getColumns:()=>[{label:Ve(e),getValue:e=>e.label},...Ue(e)?[{label:n(`Country`,`jetpack-premium-analytics-pkg`),getValue:e=>e.countryFull}]:[],{label:n(`Views`,`jetpack-premium-analytics-pkg`),getValue:e=>e.views}]}}var P,F,I;function L(){return(L=e((()=>{ge(),r(),x(),se(),P={countries:`country`,regions:`region`,cities:`city`},F={country:`countries`,region:`regions`,city:`cities`},I=(e,t)=>t.views-e.views})))()}var qe,Je,Ye,Xe,Ze,Qe,$e,et,tt,R;function nt(){return(nt=e((()=>{qe=`_root_33236_1`,Je=`_trail_33236_9`,Ye=`_content_33236_13`,Xe=`_bodyHeader_33236_20`,Ze=`_stateArea_33236_27`,Qe=`_chartArea_33236_32`,$e=`_leaderboardPanel_33236_42`,et=`_leaderboard_33236_42`,tt=`_geoChart_33236_58`,R={root:qe,trail:Je,content:Ye,bodyHeader:Xe,stateArea:Ze,chartArea:Qe,leaderboardPanel:$e,leaderboard:et,geoChart:tt}})))()}function rt({data:e,hasComparison:t,isLoading:n,drillDepth:r,reportParams:i}){let a=JSON.stringify(i),[s,c]=(0,o.useState)(null);return n||s?.drillDepth===r&&s.paramsKey===a&&s.data===e||c({drillDepth:r,paramsKey:a,data:e,hasComparison:t}),n&&s&&s.paramsKey===a&&r>s.drillDepth&&s.data.length>0?{data:s.data,hasComparison:s.hasComparison,isHeld:!0,drillDepth:s.drillDepth}:{data:e,hasComparison:t,isHeld:!1,drillDepth:r}}function it(){return(it=e((()=>{a()})))()}function at(e){let t=typeof e.label==`string`?e.label:String(e.label),n=e.countryCode??``,r=e.countryFull??n;return{key:`${n}:${t}`,label:t,countryCode:n,countryFull:r,value:e.views,previousValue:e.previousViews,region:e.region??``,coordinates:e.coordinates}}function ot({reportParams:e,max:t,geoMode:n=`country`,filter:r}){let i={...e,geoMode:n,max:t,...N(r)},{comparisonRows:a,hasComparison:s,isLoading:c,isFetching:l,hasData:u,isError:d,error:f,refetch:p}=A(i,{maxRows:t}),m=(0,o.useMemo)(()=>(a?.rows??[]).map(at),[a]),h=m.length===0&&d;return{data:m,hasComparison:s,isLoading:c,isFetching:l,hasData:u,isError:h,error:h?f:null,refetch:p}}function st(){return(st=e((()=>{j(),a(),L()})))()}function ct(e,t){return e===0?t:[`region`,`city`][e-1]}function lt({geoGranularity:e}){ie();let{reportParams:r}=Te(),{drillDownItem:i,drillDown:a,resetDrillDown:s}=Ee(),l=i?.country,u=0;i&&(u=i.region?2:1);let d=ct(u,e),f=(0,o.useMemo)(()=>i?{country:i.country.code,region:i.region}:void 0,[i]),p=ot({reportParams:r,max:10,geoMode:d,filter:f}),{isLoading:m,isFetching:h,isError:g,error:_,refetch:ee}=p,{data:v,hasComparison:y,isHeld:b,drillDepth:te}=rt({...p,drillDepth:u,reportParams:r}),ne=He(M(ct(te,e))),x=ze({isLoading:m&&!b,isError:g,isEmpty:v.length===0},n(`You don’t have locations recorded yet.`,`jetpack-premium-analytics-pkg`)),S=(0,o.useMemo)(()=>Ke(M(d),f),[d,f]),C=(0,o.useMemo)(()=>(b?[]:v).filter(e=>e.countryCode).map(e=>({label:e.label,value:e.value,countryCode:e.countryCode,countryFull:e.countryFull,coordinates:e.coordinates})),[v,b]),w=O(`regions-cities`),ae=(0,o.useMemo)(()=>{let e=e=>{if(b||!e.countryCode||w)return{kind:`static`};let r={code:e.countryCode,name:e.countryFull};return d===`country`?{kind:`drillDown`,onClick:()=>a({country:r}),ariaLabel:t(n(`View regions in %s`,`jetpack-premium-analytics-pkg`),e.countryFull)}:d===`region`?{kind:`drillDown`,onClick:()=>a({country:r,region:e.label}),ariaLabel:t(n(`View cities in %s`,`jetpack-premium-analytics-pkg`),e.label)}:{kind:`static`}};return v.map(t=>{let n=ye(t.countryCode);return{id:t.key,...Me({label:t.label,media:{kind:`flag`,url:n??void 0,country:t.countryFull},action:e(t)}),currentValue:t.value,previousValue:t.previousValue}})},[v,d,b,w,a]),T=i?.region&&e===`country`?i.country:null,E=(0,o.useCallback)(()=>{T?a({country:T}):s()},[T,s,a]),D=i?(0,B.jsx)(ke,{label:T?.name??n(`All locations`,`jetpack-premium-analytics-pkg`),ariaLabel:T?t(n(`View regions in %s`,`jetpack-premium-analytics-pkg`),T.name):n(`View all locations`,`jetpack-premium-analytics-pkg`),onClick:E,current:i.region??i.country.name,className:R.trail}):null,se=D?(0,B.jsx)(c,{direction:`row`,align:`center`,className:R.bodyHeader,children:D}):null;return ce({report:`locations`,section:M(e),csv:{exporter:S,status:{isLoading:m,isError:g},rowCount:v.length}}),(0,B.jsxs)(`div`,{className:R.content,children:[se,(0,B.jsx)(`div`,{className:R.stateArea,children:(0,B.jsx)(Ce,{isLoading:x.isLoading,isFetching:h,isError:g,isEmpty:v.length===0,error:xe(_,{retryDescription:n(`We couldn't load location data. Please try again in a moment.`,`jetpack-premium-analytics-pkg`),onRetry:ee}),empty:x.empty,children:(0,B.jsxs)(`div`,{className:R.chartArea,children:[(0,B.jsx)(re,{isDisabled:b,className:R.leaderboardPanel,children:(0,B.jsx)(je,{data:ae,loading:b,withOverlayLabel:!0,withComparison:y,showLegend:!1,columns:{label:ne,metric:`views`},dataFormat:{type:`number`,options:{useMultipliers:!0,decimals:0}},className:R.leaderboard})}),(0,B.jsx)(`div`,{className:R.geoChart,children:(0,B.jsx)(oe,{rows:C,mode:d,focusCountry:l,resizeDebounceTime:100})})]})})})]})}function z({attributes:e={}}){let t=e?.geoGranularity??V,n=Object.values(P).includes(t)?t:V;return n!==`country`&&O(`regions-cities`)?(0,B.jsx)(f,{attributes:e,children:(0,B.jsx)(Pe,{feature:`regions-cities`})}):(0,B.jsx)(f,{attributes:e,children:(0,B.jsx)(`div`,{className:R.root,children:(0,B.jsx)(lt,{geoGranularity:n},n)})})}var B,V;function ut(){return(ut=e((()=>{ve(),T(),Ae(),L(),ae(),Fe(),De(),l(),Se(),Ne(),be(),Oe(),we(),le(),ne(),a(),r(),s(),Be(),nt(),it(),st(),B=i(),V=`country`})))()}var dt;function ft(){return(ft=e((()=>{dt={example:{attributes:{geoGranularity:`country`}}}})))()}var pt,mt,ht,gt,_t,vt,yt,bt,xt;function St(){return(St=e((()=>{pt=`jpa/locations`,mt=`jpa/map-marker`,ht=`Top locations`,gt=`Where your visitors are viewing from — by country, region, or city.`,_t={content:`The countries, regions, and cities where your visitors came from, sorted by views.`,links:[{label:`Learn more`,href:`https://jetpack.com/support/jetpack-stats/`}]},vt=`stats`,yt=`framed`,bt=[{id:`geoGranularity`,type:`jpa/toggle-group`,label:`View by`,relevance:`high`,elements:[{value:`country`,label:`Countries`},{value:`region`,label:`Regions`},{value:`city`,label:`Cities`}]}],xt={name:pt,icon:mt,title:ht,description:gt,help:_t,category:vt,presentation:yt,attributes:bt}})))()}function Ct({withComparison:e,geoGranularity:t}){return{geoGranularity:t,reportParams:E(e)}}function H(e){return(0,W.jsx)(z,{attributes:Ct(e)})}function U(e){return(0,W.jsx)(z,{attributes:{geoGranularity:`country`,reportParams:E(!1,e)}})}function wt(e){return(0,W.jsx)(z,{...e})}function Tt({withComparison:e,geoGranularity:t,...n}){return(0,W.jsx)(te,{...n,widgetType:Dt,renderModule:Et,renderComponent:wt,attributes:Ct({withComparison:e,geoGranularity:t})})}var W,Et,Dt,G,K,q,J,Y,X,Z,Q,$,Ot;function kt(){return(kt=e((()=>{D(),g(),b(),C(),y(),u(),Le(),Re(),ut(),ft(),St(),W=i(),d(),Ie(),Et=`storybook/locations`,Dt=ee(xt,dt),G={title:`Packages/Premium Analytics/Widgets/Locations`,component:z,tags:[`autodocs`],argTypes:{withComparison:{control:`boolean`,description:`Include previous-period comparison report params.`},geoGranularity:{control:`radio`,options:[`country`,`region`,`city`],description:`The "View by" toolbar attribute rendered by the widget host.`}},parameters:{docs:{description:{component:"The \"Locations\" widget. Shows visitor views by country, region, or city, with drill-down from a country into its regions and from a region into its cities, using the global dashboard date range. The Countries/Regions/Cities view is the `geoGranularity` attribute (`relevance: 'high'`), exposed as a control by the widget host."}}}},K={render:H,args:{withComparison:!1,geoGranularity:`country`},decorators:[_,w]},q={render:H,args:{withComparison:!0,geoGranularity:`country`},decorators:[_,w]},J={render:H,args:{withComparison:!1,geoGranularity:`region`},decorators:[_,w]},Y={render:H,args:{withComparison:!1,geoGranularity:`city`},decorators:[_,w]},X={render:()=>U(`last-90-days`),tags:[`!autodocs`],decorators:[_,w],beforeEach:()=>(k(`stats/location-views`,`loading`),()=>k(`stats/location-views`,null))},Z={render:()=>U(`last-7-days`),tags:[`!autodocs`],decorators:[_,w],beforeEach:()=>(k(`stats/location-views`,`error`),()=>k(`stats/location-views`,null))},Q={render:()=>U(`last-365-days`),tags:[`!autodocs`],decorators:[_,w],beforeEach:()=>(k(`stats/location-views`,`empty`),()=>k(`stats/location-views`,null))},$={tags:[`widget-dashboard`],render:e=>(0,W.jsx)(Tt,{...e}),args:{...h,widgetWidth:2,widgetHeight:1,withComparison:!0,geoGranularity:`country`},argTypes:{...v,withComparison:{control:`boolean`,description:`Include previous-period comparison report params.`},geoGranularity:{control:`radio`,options:[`country`,`region`,`city`],description:`The "View by" toolbar attribute rendered by the widget host.`}}},Ot=[`Default`,`WithComparison`,`RegionsMode`,`CitiesMode`,`Loading`,`Error`,`Empty`,`WidgetDashboardWithWidget`],K.parameters={...K.parameters,docs:{...K.parameters?.docs,source:{originalSource:`{
+  render: renderLocationsWidget,
+  args: {
+    withComparison: false,
+    geoGranularity: 'country'
+  },
+  decorators: [withWidgetCanvas, withStoryRouter]
+}`,...K.parameters?.docs?.source}}},q.parameters={...q.parameters,docs:{...q.parameters?.docs,source:{originalSource:`{
+  render: renderLocationsWidget,
+  args: {
+    withComparison: true,
+    geoGranularity: 'country'
+  },
+  decorators: [withWidgetCanvas, withStoryRouter]
+}`,...q.parameters?.docs?.source}}},J.parameters={...J.parameters,docs:{...J.parameters?.docs,source:{originalSource:`{
+  render: renderLocationsWidget,
+  args: {
+    withComparison: false,
+    geoGranularity: 'region'
+  },
+  decorators: [withWidgetCanvas, withStoryRouter]
+}`,...J.parameters?.docs?.source}}},Y.parameters={...Y.parameters,docs:{...Y.parameters?.docs,source:{originalSource:`{
+  render: renderLocationsWidget,
+  args: {
+    withComparison: false,
+    geoGranularity: 'city'
+  },
+  decorators: [withWidgetCanvas, withStoryRouter]
+}`,...Y.parameters?.docs?.source}}},X.parameters={...X.parameters,docs:{...X.parameters?.docs,source:{originalSource:`{
+  render: () => renderLocationsOnPreset('last-90-days'),
+  // Off the shared autodocs page — path-keyed override; see forceStatsMockState.
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState('stats/location-views', 'loading');
+    return () => forceStatsMockState('stats/location-views', null);
+  }
+}`,...X.parameters?.docs?.source},description:{story:`First load: the fetch is in flight, so the widget shows its loading state. The
+mock is forced to never resolve for the duration of this story.`,...X.parameters?.docs?.description}}},Z.parameters={...Z.parameters,docs:{...Z.parameters?.docs,source:{originalSource:`{
+  render: () => renderLocationsOnPreset('last-7-days'),
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState('stats/location-views', 'error');
+    return () => forceStatsMockState('stats/location-views', null);
+  }
+}`,...Z.parameters?.docs?.source},description:{story:`The fetch failed: the widget shows its error state with a Retry action (which
+re-runs the query — still mocked as failing while this story is active).`,...Z.parameters?.docs?.description}}},Q.parameters={...Q.parameters,docs:{...Q.parameters?.docs,source:{originalSource:`{
+  render: () => renderLocationsOnPreset('last-365-days'),
+  tags: ['!autodocs'],
+  decorators: [withWidgetCanvas, withStoryRouter],
+  beforeEach: () => {
+    forceStatsMockState('stats/location-views', 'empty');
+    return () => forceStatsMockState('stats/location-views', null);
+  }
+}`,...Q.parameters?.docs?.source},description:{story:`Resolved with no rows: the widget shows the generic empty state (the magnifier
+glyph and "We couldn’t find results for this time period.").`,...Q.parameters?.docs?.description}}},$.parameters={...$.parameters,docs:{...$.parameters?.docs,source:{originalSource:`{
+  tags: ['widget-dashboard'],
+  render: args => <LocationsDashboardStory {...args} />,
+  args: {
+    ...DEFAULT_WIDGET_DASHBOARD_STORY_ARGS,
+    widgetWidth: 2,
+    widgetHeight: 1,
+    withComparison: true,
+    geoGranularity: 'country'
+  },
+  argTypes: {
+    ...widgetDashboardWithWidgetArgTypes,
+    withComparison: {
+      control: 'boolean',
+      description: 'Include previous-period comparison report params.'
+    },
+    geoGranularity: {
+      control: 'radio',
+      options: ['country', 'region', 'city'],
+      description: 'The "View by" toolbar attribute rendered by the widget host.'
+    }
+  }
+}`,...$.parameters?.docs?.source}}}})))()}kt();export{Y as CitiesMode,K as Default,Q as Empty,Z as Error,X as Loading,J as RegionsMode,$ as WidgetDashboardWithWidget,q as WithComparison,Ot as __namedExportsOrder,G as default};
