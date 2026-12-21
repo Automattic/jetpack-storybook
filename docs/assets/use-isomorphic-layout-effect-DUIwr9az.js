@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{n as t,t as n}from"./react-CkfAI8i4.js";var r;function i(){return(i=e((()=>{t(),r=typeof window<`u`?n.useLayoutEffect:n.useEffect})))()}export{r as n,i as t};
