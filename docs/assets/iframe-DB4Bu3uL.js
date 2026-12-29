@@ -1,1 +1,0 @@
-import{t as e}from"./iframe-CmP7-7QD.js";e();
